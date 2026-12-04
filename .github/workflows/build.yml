@@ -25,10 +25,12 @@ jobs:
           gradle-version: '9.6'
 
       - name: Build mod
+        working-directory: ./mine-korea-button-fabric-26.3-fixed-source
         run: gradle build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: mine-korea-button
-          path: build/libs/*.jar
+          path: mine-korea-button-fabric-26.3-fixed-source/build/libs/*.jar
+
